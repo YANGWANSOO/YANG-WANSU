@@ -1,0 +1,11 @@
+{
+  "name": "shorts-agent",
+  "version": "0.1.0",
+  "private": true,
+  "description": "대본 한 장으로 쇼츠 영상을 만드는 자동화 도구",
+  "type": "module",
+  "dependencies": {
+    "puppeteer-core": "^24.0.0"
+  },
+  "license": "MIT"
+}
